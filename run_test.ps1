@@ -1,0 +1,1 @@
+echo "Hello" | python 'c:\Users\D.D.Anish\OneDrive\Pictures\chatbot\chatbot.py' > 'c:\Users\D.D.Anish\OneDrive\Pictures\chatbot\ps_output.txt' 2>&1
